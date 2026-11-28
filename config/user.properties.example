@@ -1,5 +1,25 @@
-# Example JMeter user properties
-# Copy to user.properties if needed and adjust values.
+# Example JMeter user properties for the DummyJSON test plan.
+#
+# Copy this file to config/user.properties and load it with
+#   -p config/user.properties
+# or pass the values with -J. Never commit real credentials.
+#
+# The test plan reads these values with ${__P(name,default)}:
+#   base_url    -> HTTP Request Defaults domain (https is always used)
+#   product_id  -> product used by the "Add Product To Cart" request
+#   username    -> DummyJSON account used by the authenticated scenarios
+#   password    -> password for that account
+
+# Safe defaults for the public host and product.
+base_url=dummyjson.com
+product_id=1
+
+# REQUIRED before running the authenticated test.
+# Replace CHANGE_ME with a real DummyJSON demo account at run time only.
+username=CHANGE_ME
+password=CHANGE_ME
+
+# Keep result files small and avoid persisting response bodies or request data.
 jmeter.save.saveservice.output_format=csv
 jmeter.save.saveservice.response_data=false
 jmeter.save.saveservice.samplerData=false

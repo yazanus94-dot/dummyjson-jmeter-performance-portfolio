@@ -1,0 +1,10 @@
+# Real credentials must never be committed.
+config/user.properties
+
+# JMeter runtime logs
+jmeter.log
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
