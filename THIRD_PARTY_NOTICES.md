@@ -27,7 +27,7 @@ them and points to the upstream license texts.
 | metisMenu | 1.1.3 | MIT License | Copyright (c) 2014 Osman Nuri Okumus — https://github.com/onokumus/metisMenu |
 | Font Awesome | 4.2.0 | SIL Open Font License 1.1 (fonts), MIT License (CSS), CC BY 3.0 (documentation) | Copyright (c) Dave Gandy — http://fontawesome.io/ |
 | jQuery Cookie Plugin | 1.4.1 | MIT License | Copyright (c) 2013 Klaus Hartl — https://github.com/carhartl/jquery-cookie |
-| jquery.numberformatter | 1.2.3 | MIT License (upstream also offers GPL) | Copyright (c) Team DF — https://github.com/teamdf/jquery-number |
+| jquery.numberformatter (jQuery Number Plugin) | 1.2.3 | MIT License | Copyright (c) 2012 Digital Fusion (Team DF) — https://github.com/customd/jquery-number |
 | tablesorter | 2.23.5 | MIT License (upstream also offers GPL) | Copyright (c) Christian Bach and contributors — https://mottie.github.io/tablesorter/ |
 | Curved Lines (`curvedLines.js`) | (no version header) | MIT License | Copyright (c) 2011 Michael Zinsmaier and nergal.dev; 2012 Thomas Ritou — https://github.com/MichaelZinsmaier/CurvedLines |
 | jahashtable (`hashtable.js`) | (build placeholders in header) | Apache License 2.0 | Copyright (c) Tim Down — http://www.timdown.co.uk/jshashtable/ |
