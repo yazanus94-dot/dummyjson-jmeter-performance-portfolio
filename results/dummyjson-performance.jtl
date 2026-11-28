@@ -1,0 +1,9 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795862304519,1331,Login,200,OK,API Users 1-2,text,true,,2907,225,2,2,https://dummyjson.com/auth/login,1331,0,1062
+1795862304212,1612,Login,200,OK,API Users 1-1,text,true,,2907,225,2,2,https://dummyjson.com/auth/login,1605,0,1318
+1795862306379,216,Authenticated Profile,200,OK,API Users 1-2,text,true,,2491,540,2,2,https://dummyjson.com/auth/me,215,0,0
+1795862306383,219,Authenticated Profile,200,OK,API Users 1-1,text,true,,2491,540,2,2,https://dummyjson.com/auth/me,219,0,0
+1795862307104,225,Browse Products,200,OK,API Users 1-1,text,true,,8482,165,2,2,https://dummyjson.com/products?limit=5,224,0,0
+1795862307100,229,Browse Products,200,OK,API Users 1-2,text,true,,8474,165,2,2,https://dummyjson.com/products?limit=5,214,0,0
+1795862307834,219,Add Product To Cart,201,Created,API Users 1-1,text,true,,1389,226,2,2,https://dummyjson.com/carts/add,219,0,0
+1795862307834,231,Add Product To Cart,201,Created,API Users 1-2,text,true,,1400,226,1,1,https://dummyjson.com/carts/add,231,0,0

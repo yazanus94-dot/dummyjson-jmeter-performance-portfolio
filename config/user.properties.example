@@ -1,0 +1,5 @@
+# Example JMeter user properties
+# Copy to user.properties if needed and adjust values.
+jmeter.save.saveservice.output_format=csv
+jmeter.save.saveservice.response_data=false
+jmeter.save.saveservice.samplerData=false
