@@ -1,9 +1,9 @@
 timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
-1795865786588,1314,Login,200,OK,API Users 1-1,text,true,,2906,225,2,2,https://dummyjson.com/auth/login,1314,0,791
-1795865786989,691,Login,200,OK,API Users 1-2,text,true,,2909,225,2,2,https://dummyjson.com/auth/login,687,0,392
-1795865789238,210,Authenticated Profile,200,OK,API Users 1-1,text,true,,2487,540,2,2,https://dummyjson.com/auth/me,209,0,0
-1795865789238,210,Authenticated Profile,200,OK,API Users 1-2,text,true,,2491,540,2,2,https://dummyjson.com/auth/me,209,0,0
-1795865789950,209,Browse Products,200,OK,API Users 1-1,text,true,,8482,165,2,2,https://dummyjson.com/products?limit=5,205,0,0
-1795865789950,220,Browse Products,200,OK,API Users 1-2,text,true,,8480,165,2,2,https://dummyjson.com/products?limit=5,218,0,0
-1795865790674,225,Add Product To Cart,201,Created,API Users 1-1,text,true,,1402,226,2,2,https://dummyjson.com/carts/add,225,0,0
-1795865790674,226,Add Product To Cart,201,Created,API Users 1-2,text,true,,1396,226,2,2,https://dummyjson.com/carts/add,225,0,0
+1795868081603,539,Login,200,OK,API Users 1-2,text,true,,2907,225,2,2,https://dummyjson.com/auth/login,534,0,267
+1795868081210,973,Login,200,OK,API Users 1-1,text,true,,2913,225,2,2,https://dummyjson.com/auth/login,973,0,660
+1795868083331,198,Authenticated Profile,200,OK,API Users 1-2,text,true,,2483,540,2,2,https://dummyjson.com/auth/me,198,0,0
+1795868083331,231,Authenticated Profile,200,OK,API Users 1-1,text,true,,2486,540,2,2,https://dummyjson.com/auth/me,231,0,0
+1795868084034,187,Browse Products,200,OK,API Users 1-2,text,true,,8478,165,2,2,https://dummyjson.com/products?limit=5,184,0,0
+1795868084065,231,Browse Products,200,OK,API Users 1-1,text,true,,8475,165,2,2,https://dummyjson.com/products?limit=5,229,0,0
+1795868084723,186,Add Product To Cart,201,Created,API Users 1-2,text,true,,1393,226,2,2,https://dummyjson.com/carts/add,186,0,0
+1795868084803,215,Add Product To Cart,201,Created,API Users 1-1,text,true,,1395,226,1,1,https://dummyjson.com/carts/add,215,0,0
