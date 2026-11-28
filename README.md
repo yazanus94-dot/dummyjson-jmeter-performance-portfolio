@@ -135,6 +135,25 @@ Per-scenario dashboard values:
 | Browse Products | 2 | 209.00 | 209.00 | 187 | 231 |
 | Add Product To Cart | 2 | 200.50 | 200.50 | 186 | 215 |
 
+### Metric definitions
+
+- **Total requests** — number of HTTP sampler executions recorded in the JTL
+  file. Each of the four scenarios runs once per virtual user, so 2 users ×
+  4 scenarios = 8 requests.
+- **Successful / failed requests** — samples whose `success` flag is `true` /
+  `false`. A response assertion or JSR223 assertion can mark a sample failed
+  even when the HTTP status code is 200.
+- **Error percentage** — failed requests ÷ total requests × 100.
+- **Average response time** — arithmetic mean of the `elapsed` time (in
+  milliseconds) of all samples.
+- **Median response time** — the 50th percentile: half of the samples are
+  faster and half are slower.
+- **Percentiles (P90, P95, P99)** — the response time at or below which 90 %,
+  95 % and 99 % of samples completed. These values come from the JMeter HTML
+  dashboard, which uses the estimator described below.
+- **Throughput** — completed requests per second over the measured test
+  duration (the dashboard's `Transactions/s` column).
+
 ### Percentile calculation method
 
 The P90/P95/P99 values above are taken from the JMeter HTML dashboard
