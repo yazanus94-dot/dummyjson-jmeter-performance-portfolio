@@ -1,6 +1,10 @@
 param(
     [string]$JMeterHome = "C:\apache-jmeter-5.6.3",
-    [string]$ProjectRoot = (Split-Path -Parent $PSScriptRoot)
+    [string]$ProjectRoot = (Split-Path -Parent $PSScriptRoot),
+    [string]$Username,
+    [string]$Password,
+    [string]$ProductId = "1",
+    [string]$BaseUrl = "dummyjson.com"
 )
 
 $jmeter = Join-Path $JMeterHome "bin\jmeter.bat"
@@ -14,4 +18,8 @@ if (Test-Path $reportDir) { Remove-Item -Recurse -Force $reportDir }
 New-Item -ItemType Directory -Path $reportDir | Out-Null
 if (Test-Path $jtl) { Remove-Item -Force $jtl }
 
-& $jmeter -n -t $testPlan -l $jtl -e -o $reportDir
+$jmeterArgs = @("-n", "-t", $testPlan, "-Jbase_url=$BaseUrl", "-Jproduct_id=$ProductId", "-l", $jtl, "-e", "-o", $reportDir)
+if ($Username) { $jmeterArgs += "-Jusername=$Username" }
+if ($Password) { $jmeterArgs += "-Jpassword=$Password" }
+
+& $jmeter @jmeterArgs

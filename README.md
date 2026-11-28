@@ -38,7 +38,7 @@ Apache JMeter 5.6.3
 Run:
 
 ```powershell
-jmeter -n -t test-plans/dummyjson-api-performance.jmx -l results/dummyjson-performance.jtl -e -o reports/HTML_Report_Final
+jmeter -n -t test-plans/dummyjson-api-performance.jmx -Jusername=<username> -Jpassword=<password> -l results/dummyjson-performance.jtl -e -o reports/HTML_Report_Final
 ```
 
 Or use `scripts/run-performance-test.ps1`.
@@ -50,9 +50,13 @@ Latest successful run:
 - Total requests: 8
 - Successful requests: 8
 - Error percentage: 0%
-- Average response time: 535.25 ms
-- Minimum: 216 ms
-- Maximum: 1612 ms
+- Average response time: 429.00 ms
+- Median: 220.00 ms
+- P90: 854.60 ms
+- P95: 967.30 ms
+- P99: 1057.46 ms
+- Minimum: 207 ms
+- Maximum: 1080 ms
 
 ## HTML Report Access
 
